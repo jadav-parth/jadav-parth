@@ -2,7 +2,7 @@
 
 **Computer Engineering Student | Flutter Developer**
 
-I am passionate about software development and building practical applications.
+I am passionate about software development and building applications.
 
 ## About Me
 
@@ -32,6 +32,6 @@ I am passionate about software development and building practical applications.
 
 ## Contact Me
 
-📧 [parthkjadav@gmail.com](mailto:parthkjadav@gmail.com)
+✉️ **Email:** [parthkjadav@gmail.com](mailto:parthkjadav@gmail.com)
 
-🌐 [GitHub Profile](https://github.com/jadav-parth)
+🔗 **GitHub:** [jadav-parth](https://github.com/jadav-parth)
