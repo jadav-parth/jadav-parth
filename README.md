@@ -27,8 +27,8 @@ I am passionate about software development and building applications.
 ## Featured Projects
 
 - **BillPoint** – Smart Invoice Generator & Billing Management System.
-- **StudentEdu** – Student Management System.
-- **WalletWise** – Student Expense Tracker.
+- **StudentEdu** – Student Academic Management Portal.
+- **WalletWise** – Personal Finance Management System.
 
 ## Contact Me
 
