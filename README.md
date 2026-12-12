@@ -9,7 +9,7 @@ I am passionate about software development and building applications.
 - 🎓 Diploma in Computer Science & Engineering
 - 💻 Interested in Software & Web Development
 - 📱 Building applications with Flutter and Dart
-- 🌱 Always learning new technologies
+- 👨🏻‍💻 Always learning new technologies
 
 ## Technologies I Work With
 
