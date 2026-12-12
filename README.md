@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Parth Jadav
+# 👋 Hi, I am Parth Jadav
 
 ### Computer Engineering Student | Flutter Developer | Software Development Enthusiast
 
@@ -69,12 +69,12 @@ Currently pursuing Diploma in Computer Engineering, Semester 5.
 
 ---
 
-## 🤝 Connect With Me
+## 📬 Contact Me
+
+📧 **Email:** [parthkjadav@gmail.com](mailto:parthkjadav@gmail.com)
 
 [![GitHub](https://img.shields.io/badge/GitHub-jadav--parth-181717?style=for-the-badge&logo=github)](https://github.com/jadav-parth)
 
-I'm interested in technology, software development, and building useful projects.
-
 ---
 
-<sub>© 2026 Parth Jadav · Built with passion for technology.</sub>
+<sub>© 2026 Parth Jadav</sub>
