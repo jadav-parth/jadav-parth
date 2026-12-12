@@ -1,12 +1,12 @@
 # Hi, I am Parth Jadav 👋
 
-**COMPUTER SCIENCE & ENGINEERING | Flutter Developer**
+**Computer Science & Engineering Student | Flutter Developer**
 
 I am passionate about software development and building applications.
 
 ## About Me
 
-- 🎓 Diploma in Computer Engineering
+- 🎓 Diploma in Computer Science & Engineering
 - 💻 Interested in Software & Web Development
 - 📱 Building applications with Flutter and Dart
 - 🌱 Always learning new technologies
